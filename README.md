@@ -7,6 +7,7 @@ Shared local Docker services for Stan Jay Solutions projects.
 - PostgreSQL
 - Redis
 - MinIO
+- MinIO bucket bootstrap
 - Mailpit
 - pgAdmin
 
@@ -28,6 +29,7 @@ The `init-sjs-databases.sql` file lists the standard local databases:
 - `general_election_platform`
 - `self_checkout_db`
 - `erp_database`
+- `churchhub_db`
 
 ## Security
 
